@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+type: software
+title: "model_cospectrum: analytical model cospectrum"
+abstract: >-
+  Python implementation of an analytical model cospectrum (Eqs. 10 and 11 of
+  the associated paper). It includes conversion from 3D shell-summed spectra to
+  1D transverse spectra, calculation of the normalized diffusivity K_theta, and
+  a script that creates Figs. 1-3 of the paper.
+authors:
+  - family-names: "Randelhoff"
+    given-names: "Achim"
+version: "1.0.0"
+license: GPL-3.0-or-later
+keywords:
+  - cospectrum
+  - spectral model
+  - stratified turbulence
+  - diffusivity
+references:
+  - type: article
+    title: "Modelling eddy diffusivity in the ocean with scalar-velocity cospectra"
+    authors:
+      - family-names: "Randelhoff"
+        given-names: "Achim"
+    doi: "10.5194/egusphere-2026-4080"
+    url: "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-4080/"
+    year: 2026
